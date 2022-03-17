@@ -1,3 +1,35 @@
 Docker란 [리눅스 컨테이너를 기반으로 하여 특정한 서비스를 패키징하고 배포하는데 유용한 오픈소스 프로그램](https://velog.io/@ckstn0777/%EB%8F%84%EC%BB%A4%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)이다.
 
 ## Linux machine 에 docker 설치
+### Docker engine 설치 [[참고](https://dongle94.github.io/docker/docker-ubuntu-install/#%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EB%B0%8F-http-%ED%8C%A8%ED%82%A4%EC%A7%80-%EC%84%A4%EC%B9%98)]
+
+스크립트를 이용한 설치
+```sh
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+```
+
+도커 버전 확인
+```shell
+sudo docker version
+```
+
+컨테이너 실행
+```shell
+sudo docker run --rm hello-world
+```
+
+### Sudo 권한 없이 docker 실행 [[참고](https://dongle94.github.io/docker/docker-permission-error/)]
+Docker는 머신 내부에서 unix socket 통신을 기반으로 작동한다. 소켓 파일은 보통 `root` 사용자의 소유로 설정되어있기 때문에 `docker` 명령어를 실행하기 위해선 `sudo`권한이 필요하다. 매번 docker를 작동하기 위해 `sudo`명령어를 입력하는 것은 귀찮은데, 일반 사용자에게 `docker` 명령어와 관련된 소켓의 접근 권한을 부여하는 작업을 통해 이를 해결할 수 있다.
+
+터미널에 다음과 같이 입력하여 현재 사용자의 속해있는 그룹을 확인한다. `docker`가 출력에 있는지 확인한다.
+```shell
+groups $계정명
+```
+
+없다면
+```shell
+sudo groupadd docker
+sudo usermod -aG docker $계정명
+```
+이후 터미널 세션을 재접속한다.
