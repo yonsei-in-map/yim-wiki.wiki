@@ -22,5 +22,9 @@ AWS 에서 개인적으로 개발용 EC2 인스턴스 구축하는 방법을 공
 sudo apt update -y
 sudo apt upgrade -y
 ```
+### 필수 패키지 설치
+```shell
+sudo apt install curl
+```
 ### Docker 설치
 [Linux machine에 docker 설치](https://github.com/yonsei-in-map/yim-wiki/wiki/Docker-%EC%82%AC%EC%9A%A9%EB%B2%95#linux-machine-%EC%97%90-docker-%EC%84%A4%EC%B9%98)
