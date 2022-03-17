@@ -35,6 +35,10 @@ sudo usermod -aG docker $계정명
 ```
 이후 터미널 세션을 재접속한다.
 
+### 윈도우
+WSL2와 [Docker for Windows](https://docs.docker.com/desktop/windows/install/)를 이용하면 리눅스 인스턴스 없이도 도커 환경을 사용할 수 있다.
+
+
 ## Docker 이미지 받기
 ```shell
 docker pull [OPTIONS] NAME[:TAG|@DIGEST]
