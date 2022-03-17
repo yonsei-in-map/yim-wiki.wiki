@@ -39,10 +39,23 @@ sudo usermod -aG docker $계정명
 WSL2와 [Docker for Windows](https://docs.docker.com/desktop/windows/install/)를 이용하면 리눅스 인스턴스 없이도 도커 환경을 사용할 수 있다.
 
 
-## Docker 이미지 받기
+## Docker 컨테이너 실행
+
+### [이미지 받기](https://docs.docker.com/engine/reference/commandline/pull/)
 ```shell
 docker pull [OPTIONS] NAME[:TAG|@DIGEST]
 ```
 
+### [이미지로 컨테이너 실행](https://docs.docker.com/engine/reference/commandline/run/)
+```shell
+docker run -d -t -p <HOSTPORT>:<CONTAINERPORT> --name <CONTAINERNAME> IMAGENAME
+```
+
 ## Docker 이미지 생성
-작성중. https://ryu-e.tistory.com/10
+[[참고](https://ryu-e.tistory.com/10)]
+### DockerFile
+```shell
+docker build -t IMAGENAME[:TAG] .
+```
+### Commit
+-
