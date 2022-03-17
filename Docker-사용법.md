@@ -53,9 +53,16 @@ docker run -d -t -p <HOSTPORT>:<CONTAINERPORT> --name <CONTAINERNAME> IMAGENAME
 
 ## Docker 이미지 생성
 [[참고](https://ryu-e.tistory.com/10)]
+
 ### DockerFile
 ```shell
 docker build -t IMAGENAME[:TAG] .
 ```
+
 ### Commit
 -
+
+### Github Container Registry에 푸쉬하기
+```shell
+docker push ghcr.io/yonsei-in-map/IMAGENAME[:TAG]
+```
