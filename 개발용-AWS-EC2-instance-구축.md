@@ -17,12 +17,12 @@ AWS 에서 개인적으로 개발용 EC2 인스턴스 구축하는 방법을 공
 #
 
 ## 우분투 초기 세팅
-# SSH 비밀번호 접근 설정
+### SSH 비밀번호 접근 설정
 [How to enable password auth in aws ec2 instances](https://rakeshwrites.medium.com/how-to-enable-password-authentication-in-aws-ec2-instances-26fbdddd74b0#:~:text=Step%201%3A%20Log%20in%20to,choice%20using%20the%20private%20key.&text=Step%202%3A%20Setup%20a%20password,command%20along%20with%20the%20username.&text=Step%203%3A%20Open%20the%20sshd_config%20file.)와 같은 방법으로 비밀번호 접근 설정 가능.
-# 패키지 업그레이드
+### 패키지 업그레이드
 ```shell
 sudo apt update -y
 sudo apt upgrade -y
 ```
-# Docker 설치
+### Docker 설치
 [Linux machine에 docker 설치](https://github.com/yonsei-in-map/yim-wiki/wiki/Docker-%EC%82%AC%EC%9A%A9%EB%B2%95#linux-machine-%EC%97%90-docker-%EC%84%A4%EC%B9%98)
