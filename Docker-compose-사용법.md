@@ -12,5 +12,5 @@ docker compose build
 
 ### Docker compose로 특정 service 실행
 ```
-docker compose run SERVICENAME
+docker compose run SERVICENAME /bin/bash
 ```
