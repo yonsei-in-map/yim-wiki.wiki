@@ -49,6 +49,7 @@ docker pull [OPTIONS] NAME[:TAG|@DIGEST]
 ### [이미지로 컨테이너 실행](https://docs.docker.com/engine/reference/commandline/run/)
 ```shell
 docker run -d -t -p <HOSTPORT>:<CONTAINERPORT> --name <CONTAINERNAME> IMAGENAME
+docker run -p 80:80 --name container_yim --privileged --v im-webserver/app:/workspace :/workspace/node_modules yim-webserver:nest
 ```
 
 ## Docker 이미지 생성
