@@ -65,7 +65,9 @@ docker build -t IMAGENAME[:TAG] .
 
 ### Github Container Registry에 푸쉬하기
 ```shell
-docker push ghcr.io/yonsei-in-map/IMAGENAME[:TAG]
+cat .\ghcr | docker login https://ghcr.io -u %id% --password-stdin
+docker tag yim-webserver:nest ghcr.io/%repo%/%image%:%tag%
+docker push ghcr.io/%repo%/%image%:%tag%
 ```
 
 ## Trouble Shooting
