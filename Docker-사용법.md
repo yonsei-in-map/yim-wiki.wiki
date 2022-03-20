@@ -66,3 +66,9 @@ docker build -t IMAGENAME[:TAG] .
 ```shell
 docker push ghcr.io/yonsei-in-map/IMAGENAME[:TAG]
 ```
+
+## Trouble Shooting
+- Windows 에서 EPERM등의 permission issue가 있는 경우
+  - `docker run`에 `--privileged` 옵션 넣기
+- `node-modules`등 라이브러리 폴더의 volume mount를 제외하고 싶은 경우
+  - container의 제외하고 싶은 폴더와 host의 null 폴더를 mount하면 됨. (= 아무 폴더도 mount하지 않으면 됨)
